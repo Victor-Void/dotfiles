@@ -47,7 +47,12 @@ Scope {
 
         Loader {
             id: sidebarContentLoader
-            active: GlobalStates.sidebarRightOpen || Config?.options.sidebar.keepRightSidebarLoaded
+            // Load on first open (while the window is visible, so the layout is
+            // computed with real geometry), then stay loaded if configured.
+            // Pre-loading before the window was ever visible leaves the content
+            // laid out with zero sizes that never reflows.
+            active: GlobalStates.sidebarRightOpen
+                || (Config?.options.sidebar.keepRightSidebarLoaded && status === Loader.Ready)
             anchors {
                 fill: parent
                 margins: Appearance.sizes.hyprlandGapsOut
