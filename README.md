@@ -14,7 +14,6 @@ no hardware-specific startup items, no personal paths, portable by default.
 - App launcher, clipboard history, emoji picker, Google-Lens-style region search
 - Notes widget, quick notes on `SUPER + Comma`
 - Media controls, on-screen keyboard, wallpaper selector, session menu
-- Waffle panel family (alternative UI) with its own action center
 - Peak-hours monitor service (DeepSeek/Anthropic rate-limit aware alerts)
 - Hyprlock + Hypridle screen locking, `custom/` overrides for your own keybinds
 - English-only, light/dark aware
