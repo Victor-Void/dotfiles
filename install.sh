@@ -141,15 +141,24 @@ fi
 
 info "Configs installed."
 
+# ------------------------------------------------------------ wallpapers -|
+if [[ -d "$HOME/Pictures/Wallpapers" ]]; then
+    warn "$HOME/Pictures/Wallpapers already exists, skipping."
+else
+    info "Installing wallpapers to $HOME/Pictures/Wallpapers"
+    mkdir -p "$HOME/Pictures"
+    cp -r "$REPO_DIR/wallpapers" "$HOME/Pictures/"
+fi
+
 # ------------------------------------------------------------ post notes ----
 cat <<EOF
 
 ${GREEN}Done!${NC} A few notes:
 
   1. Wallpapers: the config points at:
-       $HOME/Pictures/Wallpapers/wallpaper.jpg
-     Drop an image there (or change 'wallpaperPath' in
-     $DEST/illogical-impulse/config.json). Set the same path in
+       $HOME/Pictures/Wallpapers/Castle-SHimura.jpg
+     (shipped in the repo; pick another file from that folder with the
+     wallpaper selector). Set the same path in
      $DEST/hypr/hyprlock/colors.conf for the lock screen.
 
   2. Launch the shell from Hyprland:

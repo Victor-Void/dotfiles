@@ -43,11 +43,14 @@ The script:
    tools, fonts — using `yay`/`paru` if present (installs `paru` otherwise).
    Non-Arch distros get the package list printed instead.
 2. Copies the configs into `~/.config` (hypr, quickshell/ii, illogical-impulse).
-3. Resolves `$HOME` placeholders so paths work on your machine.
-4. Prints post-install notes (wallpaper path, launching `qs -c ii`).
+3. Copies the wallpapers into `~/Pictures/Wallpapers` (skipped if the folder
+   already exists).
+4. Resolves `$HOME` placeholders so paths work on your machine.
+5. Prints post-install notes (wallpaper path, launching `qs -c ii`).
 
-> The config points at `~/Pictures/Wallpapers/wallpaper.jpg` for the desktop and
-> lock-screen background. Drop an image there or change `wallpaperPath` in
+> The config points at `~/Pictures/Wallpapers/Castle-SHimura.jpg` for the desktop and
+> lock-screen background. Pick another image from that folder in the wallpaper
+> selector (`SUPER + ...` → Appearance), or change `wallpaperPath` in
 > `~/.config/illogical-impulse/config.json`.
 
 Then log out and back in, and make sure `qs -c ii` is started from your Hyprland
@@ -75,6 +78,7 @@ config (bind it in `hyprland/keybinds.lua` if it isn't already).
 │       └── translations/
 └── illogical-impulse/
     └── config.json             # shell settings (per-machine, gets $HOME resolved)
+wallpapers/                     # installed to ~/Pictures/Wallpapers
 ```
 
 ## Keybinds (defaults)
@@ -140,8 +144,8 @@ Edit your own bindings in `hypr/custom/keybinds.lua` — it is loaded last and c
 - **Keybinds / startup / env / rules**: `hypr/custom/`
 - **Shell appearance & widgets**: `quickshell/ii/` — with `--link` install, edits
   are tracked in git.
-- **Wallpaper**: `~/Pictures/Wallpapers/wallpaper.jpg` or `qs -p .../settings.qml`
-  → Appearance.
+- **Wallpaper**: `~/Pictures/Wallpapers/` (shipped in `wallpapers/`) or
+  `qs -p .../settings.qml` → Appearance.
 
 ## Credits
 
