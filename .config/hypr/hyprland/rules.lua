@@ -176,3 +176,6 @@ hl.layer_rule({ match = { namespace = "gtk4-layer-shell" }, no_anim = true})
 -- Discord scratchpad
 hl.window_rule({match = {class = "^(discord)$"}, workspace = "special:discord"})
 hl.workspace_rule({ workspace = "special:discord", gaps_out = 5 })
+
+-- Equibop -> workspace 4
+hl.window_rule({match = {class = "^(equibop)$"}, workspace = "4"})

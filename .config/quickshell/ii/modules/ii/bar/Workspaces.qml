@@ -312,7 +312,11 @@ ButtonMouseArea {
             StyledText {
                 id: specialWsText
                 anchors.centerIn: parent
-                text: (!root.vertical ? wsModel.specialWorkspaceName : "S")
+                text: (!root.vertical
+                    ? (wsModel.specialWorkspaceName
+                        ? wsModel.specialWorkspaceName[0].toUpperCase() + wsModel.specialWorkspaceName.slice(1)
+                        : "")
+                    : "S")
                 color: Appearance.colors.colOnPrimary
                 font.pixelSize: root.specialTextSize
             }
