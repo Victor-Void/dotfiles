@@ -16,7 +16,7 @@ RippleButton {
     colRipple: Appearance.colors.colLayer1Active
 
     releaseAction: function() {
-        Quickshell.execDetached(["kitty", "-e", "opencode"]);
+        Quickshell.execDetached(["/usr/bin/kitty", "-e", Quickshell.env("HOME") + "/.opencode/bin/opencode"]);
     }
 
     CustomIcon {
