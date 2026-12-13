@@ -156,7 +156,7 @@ cat <<EOF
 ${GREEN}Done!${NC} A few notes:
 
   1. Wallpapers: the config points at:
-       $HOME/Pictures/Wallpapers/Castle-SHimura.jpg
+       $HOME/Pictures/Wallpapers/shimura-castle-waterfall.jpg
      (shipped in the repo; pick another file from that folder with the
      wallpaper selector). Set the same path in
      $DEST/hypr/hyprlock/colors.conf for the lock screen.

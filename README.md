@@ -48,7 +48,7 @@ The script:
 4. Resolves `$HOME` placeholders so paths work on your machine.
 5. Prints post-install notes (wallpaper path, launching `qs -c ii`).
 
-> The config points at `~/Pictures/Wallpapers/Castle-SHimura.jpg` for the desktop and
+> The config points at `~/Pictures/Wallpapers/shimura-castle-waterfall.jpg` for the desktop and
 > lock-screen background. Pick another image from that folder in the wallpaper
 > selector (`SUPER + ...` → Appearance), or change `wallpaperPath` in
 > `~/.config/illogical-impulse/config.json`.
